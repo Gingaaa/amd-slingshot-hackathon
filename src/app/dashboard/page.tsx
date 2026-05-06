@@ -208,8 +208,8 @@ export default function PatientDashboard() {
             <CardDescription>Your tracked calories over the last 7 days.</CardDescription>
           </CardHeader>
           <CardContent className="h-[300px]">
-            <ChartContainer config={{ calories: { label: "Calories", color: "hsl(var(--primary))" } }}>
-              <BarChart accessibilityLayer data={weeklyData}>
+            <ChartContainer className="min-h-[300px] w-full" config={{ calories: { label: "Calories", color: "hsl(var(--primary))" } }}>
+              <BarChart data={weeklyData}>
                 <CartesianGrid vertical={false} />
                 <XAxis dataKey="day" tickLine={false} tickMargin={10} axisLine={false} />
                 <YAxis tickLine={false} axisLine={false} />
